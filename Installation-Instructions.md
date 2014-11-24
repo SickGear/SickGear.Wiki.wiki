@@ -5,7 +5,7 @@ Update first
 
 ```bash 
 sudo apt-get update
-`````
+````
 Install the dependencies that are required
 
 ```bash 
@@ -16,7 +16,7 @@ Clone the repository to where you want to install it, in this case /opt/SickGear
 Please update the commands with the user you wish to run SickGear as.
 In this case it's going to be **user1**.
 
-````bash 
+```bash 
 sudo git clone https://github.com/SickGear/SickGear.git /opt/SickGear
 sudo chown user1 -R /opt/SickGear
 ```
@@ -151,3 +151,83 @@ The installation assumes that you're not using the root user to install/run Sick
 All done, verify that SickGear is accessible at gui address, eg: http://mymachine:8080/SickGear
 
 Celebrate with some impromptu dancing!!
+
+### 3. Arch Linux
+
+Update first
+
+    
+    sudo pacman -Sy
+    sudo pacman -Syua
+    
+
+Install the dependencies that are required
+
+    
+    sudo pacman -S python-cheetah git python2
+    
+
+Clone the repository to where you want to install it, in this case /opt/sickgear/app/
+Please update the commands with the user you wish to run SickGear as.
+In this case it's going to be **user1** and **group1**.
+
+    
+    sudo mkdir -p /opt/sickgear/app
+    sudo mkdir -p /opt/sickgear/data
+    sudo git clone https://github.com/SickGear/SickGear.git /opt/sickgear/app
+    sudo chown user1:group1 -R /opt/sickgear
+    sudo chmod +x /opt/sickgear/app/startup-scripts/*
+    sudo chomod -R 755 /opt/sickgear/
+
+Start SickGear
+
+    
+    sudo -u user1 python2 /opt/sickgear/app/SickBeard.py  -q --daemon --nolaunch --datadir=/opt/sickgear/data
+    
+
+You should be able to access SickGear at http://localhost:8081.
+
+If you want SickGear to start at boot.
+
+Set the unit file in the systemd directory
+
+    
+    sudo cp /opt/sickgear/app/startup-scripts/arch /etc/systemd/system/multi-user.target.wants/sickgear.service
+    
+
+Verify it is set to executable
+
+    
+    chmod +x /etc/systemd/system/multi-user.target.wants/sickgear.service
+    
+Modify the files user and groups I use 1000 and 100 the default uid to the first user setup and the default gid
+
+    sudo nano /etc/systemd/system/multi-user.target.wants/sickgear.service
+
+Now make sure SickGear isn't running and start the service.
+
+    
+    sudo killall sick*
+    
+
+Make sure there is no left over files from previous versions and forks 
+
+    
+    ls -all /opt/
+    
+
+If you see anything with sickrage or sickbeard or sick anything other then sickgear remove them 
+
+    
+    sudo rm -rf /opt/sick<name of fork>
+    
+
+Run the service
+
+    
+    sudo systemctl daemon-reload
+    sudo systemctl enable sickgear
+    sudo systemctl start sickgear
+    
+
+You can access SickGear at http://localhost:8081
