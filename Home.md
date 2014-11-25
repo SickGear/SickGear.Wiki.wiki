@@ -6,6 +6,4 @@ Welcome to the SickGear wiki!
 <br>
 [Installation Instructions](Installation Instructions)
 <br>
-[Episode Status](Episode Status)
-<br>
-[Quality Settings](Quality Settings)
+See the other links on the right hand side for more
