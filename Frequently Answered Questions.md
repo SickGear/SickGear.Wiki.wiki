@@ -6,10 +6,7 @@ Scene numbering fixes issues where episodes are numbered differently between the
 
 **Does SickGear support NAS hardware?**
 
-Yes. There are pre-built NAS versions of _"Sickbeard TVRage"_ now known as SickGear:
-* [For QNAP](http://anonymz.com/?http://bit.ly/1j5WtdN) 
-* [For Asustor](http://anonymz.com/?http://bit.ly/1pFr1rW)
-* [For Thecus] (http://anonymz.com/?http://bit.ly/1fAJukV)
+Sorry, we don't have any _pre-built_ NAS versions of SickGear.
 
 **Error: Rar Not Supported: No suitable RAR unpacker installed**
 

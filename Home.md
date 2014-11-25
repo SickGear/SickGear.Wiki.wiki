@@ -1,4 +1,6 @@
-Welcome to the SickGear wiki!
+[[images/SickGear.png]]
+
+### Welcome to the SickGear wiki!
 
 [[Howto] Report Issues]([Howto] Report Issues)
 <br>
@@ -6,4 +8,5 @@ Welcome to the SickGear wiki!
 <br>
 [Installation Instructions](Installation Instructions)
 <br>
-See the other links on the right hand side for more
+<br>
+**See the other links to the right under the section _Pages_ for more**
