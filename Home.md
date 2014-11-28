@@ -1,12 +1,12 @@
-[[images/SickGear.png]]
+[[images/SickGearLogo.png]]
 
 ### Welcome to the SickGear wiki!
 
-[[Howto] Report Issues]([Howto] Report Issues)
+[[How to] Report Issues]([How-to]-Report-Issues)
 <br>
-[Frequently Asked Questions](Frequently Asked Questions)
+[Frequently Answered Questions](Frequently-Answered-Questions)
 <br>
-[Installation Instructions](Installation Instructions)
+[Installation Instructions](Installation-Instructions)
 <br>
 <br>
 **See the other links to the right under the section _Pages_ for more**

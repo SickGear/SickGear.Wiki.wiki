@@ -2,7 +2,7 @@
 
 **What does "Scene Numbering" do?**
 
-Scene numbering fixes issues where episodes are numbered differently between the scene and the originating network. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
+Scene numbering fixes issues where episodes are numbered differently between the scene and the broadcast network. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
 
 **Does SickGear support NAS hardware?**
 
