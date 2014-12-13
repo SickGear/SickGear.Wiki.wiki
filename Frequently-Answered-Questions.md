@@ -1,8 +1,10 @@
+[**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | **Frequently Answered Questions** | [Install Guides](Installation-Instructions)
+
 ## Frequently Answered Questions (FAQ)
 
-**What does "Scene Numbering" do?**
+**What does "Scene numbering" do?**
 
-Scene numbering fixes issues where episodes are numbered differently between the scene and the broadcast network. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
+Scene numbering addresses the issue where released episodes are numbered differently to what the broadcast network lists them as. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
 
 **Does SickGear support NAS hardware?**
 

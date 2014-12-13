@@ -1,3 +1,5 @@
+**SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
+
 ####Episode Status#
 
 SickBeard uses a variety of Episode Status settings to manage your TV Shows.

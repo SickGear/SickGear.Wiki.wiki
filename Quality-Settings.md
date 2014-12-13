@@ -1,3 +1,5 @@
+**SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
+
 ###Quality Settings#
 A major part of SickGear's functionality is built around the Quality Settings.  The Quality Settings allow you to instruct SickGear to Snatch a show's release, or leave it alone.
   

@@ -1,12 +1,16 @@
+[**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
+
 ## SickGear Installation
 
-1. Ubuntu
-2. CentOS / RHEL / Fedora
-3. Arch Linux
-4. Synology
+1. [Ubuntu](#ubuntu)
+2. [CentOS / RHEL / Fedora](#centos)
+3. [Arch Linux](#arch)
+4. [Synology](#synology)
 
 These guide were kindly donated by stepjohn (1-2), alazare619 (3), ItsMike (4), thanks guys.
 
+<hr>
+<a name="ubuntu"></a>
 ### 1. Ubuntu
 Update first
 
@@ -65,6 +69,7 @@ All done, you can access SickGear at http://localhost:8081
 
 ***
 
+<a name="centos"></a>
 ### 2. CentOS / RHEL / Fedora
 
 The installation should also be applicable to RHEL 6 and Fedora (12, 13, or 14) with minimal changes.
@@ -163,6 +168,7 @@ Celebrate with some impromptu dancing!!
 
 ***
 
+<a name="arch"></a>
 ### 3. Arch Linux
 
 Update first
@@ -242,6 +248,7 @@ All done, you can access SickGear at http://localhost:8081
 
 ***
 
+<a name="synology"></a>
 ### 4. Synology
 
 1. Open the Package Center

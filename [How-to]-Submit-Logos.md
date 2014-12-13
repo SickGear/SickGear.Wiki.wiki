@@ -1,3 +1,5 @@
+**SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
+
 Submitting provider logos
 -------------------------
 
