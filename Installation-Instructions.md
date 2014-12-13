@@ -1,5 +1,12 @@
 ## SickGear Installation
 
+1. Ubuntu
+2. CentOS / RHEL / Fedora
+3. Arch Linux
+4. Synology
+
+These guide were kindly donated by stepjohn (1-2), alazare619 (3), ItsMike (4), thanks guys.
+
 ### 1. Ubuntu
 Update first
 
@@ -234,3 +241,20 @@ Run the service
 All done, you can access SickGear at http://localhost:8081
 
 ***
+
+### 4. Synology
+
+1. Open the Package Center
+
+2. Go to Settings > General
+
+3. Change the Trust Level to Any Publisher
+
+4. Install Git
+
+5. Install Sickbeard-Custom with the following options:
+
+    ```
+    Fork URL: git://github.com/SickGear/SickGear.git
+    Fork branch: master
+    ```
