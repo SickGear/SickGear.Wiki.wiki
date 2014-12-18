@@ -2,53 +2,34 @@
 
 ## Frequently Answered Questions (FAQ)
 
-**What does "Scene numbering" do?**
+* [What does "Scene numbering" do?](#scene)  
+* [Does SickGear support NAS hardware?](#nas)  
+* [Cannot update SickGear, Git gives FETCH_HEAD error](#fetch_head-error)
+* [How to enable debug logging for better issue logging](#enable-debug-logging)
+* [Reverse Proxy is not working](#reverse-proxy)
+* [Releases with a different show name than listed in SickGear, and are not snatched](#not-snatched)
+* [Error: Rar Not Supported: No suitable RAR unpacker installed](#error-rar)  
+* [Error while searching ..., skipping: 'NoneType' object is not iterable](#object-is-not-iterable)
+
+<hr>
+<a name="scene"></a>
+<h4>What does "Scene numbering" do?</h4>
 
 Scene numbering addresses the issue where released episodes are numbered differently to what the broadcast network lists them as. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
 
-**Does SickGear support NAS hardware?**
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="nas"></a>
+<h4>Does SickGear support NAS hardware?</h4>
 
 Sorry, we don't have any _pre-built_ NAS versions of SickGear.
 
-**Error: Rar Not Supported: No suitable RAR unpacker installed**
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
-SickGear has ability to unpack RAR archived releases but is distributed without an OS-specific UNRAR binary. If you get this error, download a RAR binary and place it in _SickGear/lib/unrar2/_
-
-RAR Binary for...
-* Windows: [UNRAR for Windows] (http://www.rarlab.com/rar/unrarw32.exe)
-* Linux x32: [UNRAR for Linux x32] (http://www.rarlab.com/rar/rarlinux-4.1.1.tar.gz)
-* Linux x64: [UNRAR for Linux x64] (http://www.rarlab.com/rar/rarlinux-x64-4.1.1.tar.gz)
-* Mac OS X: [UNRAR for OS X] (http://www.rarlab.com/rar/rarosx-5.1.b3.tar.gz) **DEAD LINK** - then _chmod +x unrar_ in Terminal.
-* For other platforms: http://www.rarlab.com/rar_add.htm
-
-**Releases with a different show name than listed in SickGear, and are not snatched**
-
-If you encounter releases that use different show name than the one from TVDb or TVRage that SickGear uses, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
-
-A common use case is when a TVDb show has a name without a year (i.e. _Revolution_), while releases add the year that the show premiered (i.e. _Revolution (2012)_)
-
-SickGear will now recognize this show by the official and all scene exception names you provide.
-
-**Error while searching ..., skipping: 'NoneType' object is not iterable'''**
-
-Close SickGear, then delete _cache.db_ in your SickGear directory. This may solve the problem. 
-
-If you still have the same issues, search the repository for the error message (without the specific provider name) and if there's an open issue, copy your log (at Debug level). If no such issue exists, open a new one. 
-
-**How to enable debug logging for better issue logging**
-
-Shutdown SickGear, and edit the config.ini in your favourite editor. Add debug=1 in the configuration in the very first line and start SickGear. 
-Once the error happens again, use the logfile, paste it on [pastebin] (http://pastebin.org) or an equivalent site and create, or update your issue.
-
-Don't forget to remove the debug line once you're done as the output can be too much.
-
-**Reverse Proxy is not working**
-
-Make the following changes to your config.ini file:
-* _web_host=0.0.0.0_
-* _localhost_ip=[your LAN IP]_
-
-**Cannot update SickGear, Git gives FETCH_HEAD error**
+<hr>
+<a name="fetch_head-error"></a>
+<h4>Cannot update SickGear, Git gives FETCH_HEAD error</h4>
 
 Your local SickGear distribution may have changed, use the following commands...
 
@@ -72,3 +53,63 @@ rm -Rf SickBeard
 ```
 * Start SB using Syno package tool
 * Enjoy!
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="enable-debug-logging"></a>
+<h4>How to enable debug logging for better issue logging</h4>
+
+Shutdown SickGear, and edit the config.ini in your favourite editor. Add debug=1 in the configuration in the very first line and start SickGear. 
+Once the error happens again, use the logfile, paste it on [pastebin] (http://pastebin.org) or an equivalent site and create, or update your issue.
+
+Don't forget to remove the debug line once you're done as the output can be too much.
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="reverse-proxy"></a>
+<h4>Reverse Proxy is not working</h4>
+
+Make the following changes to your config.ini file:
+* _web_host=0.0.0.0_
+* _localhost_ip=[your LAN IP]_
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="not-snatched"></a>
+<h4>Releases with a different show name than listed in SickGear, and are not snatched</h4>
+
+If you encounter releases that use different show name than the one from TVDb or TVRage that SickGear uses, you can add a Scene Exception to your show [Go to Show, Edit Show] with the name that the releases are using. 
+
+A common use case is when a TVDb show has a name without a year (i.e. _Revolution_), while releases add the year that the show premiered (i.e. _Revolution (2012)_)
+
+SickGear will now recognize this show by the official and all scene exception names you provide.
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="error-rar"></a>
+<h4>Error: Rar Not Supported: No suitable RAR unpacker installed</h4>
+
+SickGear has ability to unpack RAR archived releases but is distributed without an OS-specific UNRAR binary. If you get this error, download a RAR binary and place it in _SickGear/lib/unrar2/_
+
+RAR Binary for...
+* Windows: [UNRAR for Windows] (http://www.rarlab.com/rar/unrarw32.exe)
+* Linux x32: [UNRAR for Linux x32] (http://www.rarlab.com/rar/rarlinux-4.1.1.tar.gz)
+* Linux x64: [UNRAR for Linux x64] (http://www.rarlab.com/rar/rarlinux-x64-4.1.1.tar.gz)
+* Mac OS X: [UNRAR for OS X] (http://www.rarlab.com/rar/rarosx-5.1.b3.tar.gz) **DEAD LINK** - then _chmod +x unrar_ in Terminal.
+* For other platforms: http://www.rarlab.com/rar_add.htm
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="object-is-not-iterable"></a>
+<h4>Error while searching ..., skipping: 'NoneType' object is not iterable</h4>
+
+Close SickGear, then delete _cache.db_ in your SickGear directory. This may solve the problem. 
+
+If you still have the same issues, search the repository for the error message (without the specific provider name) and if there's an open issue, copy your log (at Debug level). If no such issue exists, open a new one. 
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
