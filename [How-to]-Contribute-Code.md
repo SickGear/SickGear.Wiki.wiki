@@ -1,10 +1,10 @@
 **SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
 
-Document Dated: 13 Dec 2014
+Document Dated: 19 Dec 2014
 
 We follow [git flow] (http://nvie.com/posts/a-successful-git-branching-model/) methods for pushing code to SickGear
 
-1. For branch names, use CamelCased "feature/FancyNewFeature" (e.g. feature/ThemePicker)
+1. For branch names, use CamelCased "feature/AddFancyNewFeature" (e.g. feature/AddThemePicker, feature/ChangeThemePicker)
 
 2. Use the present tense when writing messages and changelog
 <table>
@@ -50,26 +50,36 @@ We follow [git flow] (http://nvie.com/posts/a-successful-git-branching-model/) m
 </TFOOT>
 </table>
     
-3. Thoroughly comment the commit message (commit "amend" until you are happy)...
-    * too vague... `"Fix searchtvdb api command"`
-    * better... `"Fix invalid responses when using sickbeard.searchtvdb api command."`
-    because it shows the error addressed and how/where to view the result
+3. Thoroughly comment the commit message (commit "amend" until satisfied)...  
+Add a summary on line one, then a blank line, then paragraphs to describe each item.  On PR creation, GH will auto use the first line as title, and the other paragraphs as the description field  
+    * where appropriate, state affected page(s) and/or tab(s)  
 
+    * too vague... `"Add feature abc."`  
+better... `"Add feature abc to page blah. <blank line> Use abc to do actions a, b and c."`      
+ 
+    * too vague... `"Fix searchtvdb api command"`  
+better... `"Fix invalid responses when using searchtvdb api command."`  
+because it explains the actual issue addressed and how to view/test results.
+
+    * too vague... `"Fixed error ..."`  
+better... `"Fix widget from breaking display on page blah."`      
+because anything and everything can be "Fixed error".  
+  
 4. Code conventions...
-    * tabs for indents on any line that starts with html, css, or javascript (i.e. 1 tab character per indent)
-    * spaces for indents on any python line (i.e. 4 space per indent)
+    * use tabs for indents on any line that starts with html, css, or javascript (i.e. 1 tab character per indent)
+    * use spaces for indents on any python line (i.e. 4 space per indent)
     * cheetah lines should be pulled to the left, then use regular python indents
-    * single quotes for language code except \n, in which case separate like `var = 'text' + "\n"`
-    * double quotes within html, the previous point will avoid the use of `"\"test\""`
+    * only use double quotes within html 
+    * use single quotes for all language code. For the explit use of `"\n"`, separate like so... `var = 'text' + "\n"`.  Basically, avoids `"\"test\""`
 
-5. Always submit PRs (a) [squashed](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request#squash-your-changes-optional) and (b) [rebased](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) against the **latest** develop branch
+5. Always submit PRs (a) [squashed](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request#squash-your-changes-optional) and (b) [rebased](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) against the **latest** develop. The exception is to PR bug fixes against a release/x.x.x branch **when** one exists, and update it's `CHANGES.md` instead of that on develop.
 
-6. Always supply a clear explanation in the PR of what it changes (not all testers understand code)
+6. Clearly explain in the PR what it changes (not all testers understand code)
 
-7. Always supply clear guidance in the PR how to test for your change (not all testers understand code)
+7. Clearly explain in the PR how to test for your change (not all testers understand code)
 
-8. Update the file CHANGES.md to describe (in layman terms) what your PR achieves that differs from the current master branch release, please add text at the end of the top section
+8. Update file `CHANGES.md` to describe what your PR achieves that differs from the current master branch release, please add text at the end of the top section
 
-Please appreciate that your PR may be rejected if we feel it isn't mature enough or doesn't fit our ideology to be included into SickGear. If you are unsure about if your changes would be accepted to SickGear, do feel free to ask one of the devs before you start coding.
+Please understand that your PR may be rejected if we feel it isn't mature enough or doesn't fit our ideology to be included into SickGear. If you are unsure about if your changes would be accepted to SickGear, do feel free to ask one of the devs before you start coding.
 
 Happy coding :)
