@@ -1,119 +1,110 @@
 **SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
 
-###Quality Settings#
-A major part of SickGear's functionality is built around the Quality Settings.  The Quality Settings allow you to instruct SickGear to Snatch a show's release, or leave it alone.
-  
-  
+##Quality Settings
+The quality settings allow targetted snatching of releases and are divided into two groups: Quality Presets and Quality Custom. These settings have a big bearing on **when** episodes are snatched and confusion can result by setting these values too liberally.
 
+###Quality Presets
+Are grouped [qualities](#qualities). An episode matching a preset will satisfy a snatch request **once**. Externally added episode files do *not* satisfy a snatch request and will be replaced if the show quality is higher than the episode file. Setting one or more **Custom** -> _Upgrade to_ qualities is the only way to satisfy multiple snatch requests.
+* **Any**: Will match any available quality
+* **SD**: SD TV, SD DVD
+* **HD720p**: HD TV, 720p WEB-DL, 720p BluRay
+* **HD1080p**: 1080p HD TV, 1080p WEB-DL, 1080p BluRay
+* **HD**: HD TV, 1080p HD TV, 720p or 1080p WEB-DL, 720p or 1080p BluRay
+* **Custom**: presents an _Initial_ and _Upgrade to_ list, outlined below in detail  
+
+The definitions of the above types are listed at the [end of this page](#qualities).
+
+###Quality Custom
+First, the _Initial_ list is used to snatch **the first** episode matching any selected quality.
+
+Then, the _Upgrade to_ list is used to snatch **all<sup>1</sup> successively higher** quality episodes that match a selection. Upgrades can _NOT_ occur with no items selected.
+
+<sup>1</sup>Instead of snatching all by default, enable _End upgrade on first match_ to only snatch **the first** matched episode of any quality selected in the _Upgrade to_ list.
+  
+###Basic examples using Quality Presets
+
+Say you have a popular show that is easily available and you want HD episodes but not with large file sizes.  Your best choice may be the quality preset **HD 720p**.
+
+However, some shows are tough to find with releases that can be mixed and unreliable.  In that situation, the best choice may be the quality preset **Any** to ensure you'll get a copy.
+
+Maybe you're a quality freak and you need to get your 1080p fix.  If it's got to be the best for you, then your best choice may be the quality preset **HD 1080p**.
+  
+###Advanced examples using Quality Custom
+
+1. _I only require WEB-DLs_  
+    Select Quality **Custom** them multi-select **720p WEB-DL** and **1080p WEB-DL** from the _Initial_ quality list, that's it  
+
+2. _I'm an archivist and want it all!_  
+    Select Quality **Custom** then **SD** from the _Initial_ quality list, finally multi-select every quality in the _Upgrade to_ quality list.  As a warning: this will download **every** release that comes out for the show in order of increasing quality, as they are released
+
+3. _I want a small HD version for watching now, and one 1080p quality for longer term_  
+    a) Select preset **HD 720p** then **Custom** to set the _Initial_ list to HD 720p qualities  
+    b) Multiselect _Upgrade to_ qualities **1080p HD TV**, **1080p WEB-DL**, and **1080p BluRay**  
+    This will download progressively higher quality 1080p releases until reaching 1080p BluRay, only then will it stop (note that it can take months for this process to complete leaving you puzzled over why something downloaded if you forgot the setting)  
+
+4. _I'd like to watch any version now, and collect only one 720p quality on its release_  
+    a) First, select the quality preset **Any** then change the quality to **Custom** and check that all of the **Any** qualities are selected under _Initial_  
+    b) Select the _Upgrade to_ qualities of **HD TV**, **720p WEB-DL**, and **720p BluRay**  
+    c) Enable the _End upgrade on First Match_ setting before saving  
+    This will snatch a match and then follow that up with **a single 720p** quality episode that will also be snatched if required.  This is a maximum single upgrade process.
+  
 ####Qualities#
-To begin, the basic 'unit' of Quality Settings are the individual Qualities.  The Qualities available are:
-
-* SD TV
-    * File name contains PDTV or HDTV or DSR or TVRIP, and is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]  
-or;
-    * File name contains web.dl or webrip, or is xvid or x264 or h264, but not 720\[i/p] or 1080\[i/p]
-* SD DVD
-    * File name contains DVDRip or B\[R\D]Rip, and is xvid or divx or x264, but not 720\[i/p] or 1080[i/p]
-* HD TV
-    * File name contains 720p and HDTV and x264, and not 1080\[i/p]  
-or;
-    * File name contains "hr.ws.pdtv.x264", and not 1080\[i/p]
-* RawHD TV
-    * File name contains 720p or 1080i and HDTV and MPEG-2  
-or;
-    * File name contains "1080i.HDTV" and h264
-* 1080p HD TV
-    * File name contains 1080p and HDTV and x264
-* 720p WEB-DL
-    * File name contains 720p and web.dl and h264  
-or;
-    * File name contains 720p and iTunes and h264  
-or;
-    * File name contains 720p and webrip and x264
-* 1080p WEB-DL
-    * File name contains 1080p and web.dl and h264  
-or;
-    * File name contains 1080p and iTunes and h264  
-or;
-    * File name contains 1080p and webrip and x264
-* 720p BluRay
-    * File name contains 720p and Bluray or HDDVD or B\[R\D]Rip and x264
-* 1080p BluRay
-    * File name contains 1080p and Bluray or HDDVD or B\[R\D]Rip and x264  
-
-All of these settings will find files with the required Media Extensions
-
-These Settings are broken into two main parts: Preset Qualities and Custom Qualities
+The available individual qualities are:
+<table>
+<THEAD>
+<tr>
+  <th>Quality</th>
+  <th>Filename contains</th>
+</tr>
+</THEAD>
+<TBODY>
+<tr>
+  <td rowspan=2><b>SD TV</b></td>
+  <td>pdtv, hdtv, dsr, <i>or</i> tvrip <i>..plus..</i> xvid <i>or</i> (x or h)264<br /><u>but not</u> 720/1080(i or p) and not hr.ws.pdtv.(x or h)264</td>
+</tr>
+<tr>
+  <td>web(dl or rip) <i>..plus..</i> xvid <i>or</i> (x or h)264<br /><u>but not</u> 720/1080(i or p)</td>
+</tr>
+<tr>
+  <td><b>SD DVD</b></td>
+  <td>dvdrip, brrip or bdrip <i>..plus..</i> xvid, divx <i>or</i> (x or h)264<br /><u>but not</u> 720/1080(i or p)</td>
+</tr>
+<tr>
+  <td><b>HD TV</b></td>
+  <td>720p <b>and</b> hdtv <b>and</b> (x or h)264, <i>or</i> hr.ws.pdtv.(x or h)264<br />
+  <u>but not</u> 1080(i or p)</td>
+</tr>
+<tr>
+  <td><b>RawHD TV</b></td>
+  <td>720p or 1080i <b>and</b> mpeg-2, <i>or</i> 1080(i or p) <b>and</b> h264<br />
+  <i>..plus..</i> hdtv</td>
+</tr>
+<tr>
+  <td><b>1080p HD TV</b></td>
+  <td>1080p <b>and</b> hdtv <b>and</b> x264
+</tr>
+<tr>
+  <td><b>720p WEB-DL</b></td>
+  <td>720p <i>..plus..</i> web(dl or rip), <i>or</i> itunes <b>and</b> (x or h)264</td>
+</tr>
+<tr>
+  <td><b>1080p WEB-DL</b></td>
+  <td>1080p <i>..plus..</i> web(dl or rip), <i>or</i> itunes <b>and</b> (x or h)264</td>
+</tr>
+<tr>
+  <td><b>720p BluRay</b></td>
+  <td>720p <b>and</b> (x or h)264 <i>..plus..</i> bluray, hddvd, brrip <i>or</i> bdrip</td>
+</tr>
+<tr>
+  <td><b>1080p BluRay</b></td>
+  <td>1080p <b>and</b> x264 <i>..plus..</i> bluray, hddvd, brrip <i>or</i> bdrip</td>
+</tr>
+</TBODY>
+<TFOOT>
+<tr>
+  <td colspan=2>These settings discover files with media extensions... avi, mkv, mpg, mpeg, wmv, ogm, mp4, iso, img, divx, m2ts, m4v, ts, flv, f4v, mov, rmvb, vob, dvr-ms, wtv, ogv, 3gp, webm</td>
+</tr>
+</TFOOT>
+</TABLE>
   
-  
-
-####Preset Qualities#
-
-Preset Qualities are groups of Qualities where the **first** Quality that is found which matches will satisfy the download request.
-
-* Any
-    * Will match any available Quality
-* SD
-    * SD TV or SD DVD
-* HD720p
-    * HD TV or 720p WEB-DL or 720p BluRay
-* HD1080p
-    * 1080p HD TV or 1080p WEB-DL or 1080p BluRay
-* HD
-    * HD TV or 1080p HD TV or 720p WEB-DL or 1080p WEB-DL or 720p BluRay or 1080p BluRay
-* Custom
-    * Custom Quality gives you the Initial and Archive menus, outlined below  
-  
-  
-
-####Custom Qualities#
-
-The Custom Quality gives you a new menu where you can use two special _categories_ and one special _setting_ to allow for additional customization of your desired SickGear Quality Settings: the **Initial** Quality and **Archive** Quality Categories, and the **Archive on First Match** setting.
-
-**Initial** Quality allows you to select a custom set of Qualities that instructs SickGear to download _only the first_ matched Quality
-
-**Archive** Quality allows you to select a _second_ set of Qualities that instructs SickGear to download _any successively better_ matched Quality, except where;
-
-**Archive on First Match** Setting allows you to instruct SickGear to download _only the first_ matched **Archive** Quality, even if multiple Qualities are selected
-  
-  
-
-####Basic Examples for Using Quality Settings#
-
-Say you have a show which is popular and easily available, and you want something HD, but not too big of a file size.  Your best Quality Setting choice may be the **Preset Quality** - **HD 720p**.  With that Preset Setting, you'll be able to grab a quick 720p release and keep your file size down.
-
-On the flip side of the coin, there are some shows out there that are tough to find, and releases are mixed and unreliable.  Your best Quality Setting choice may be the **Preset Quality** - **Any**.  That way, no matter what, when your show gets released, you'll grab a copy.
-
-Maybe you're a quality freak and you need to get your 1080p fix with your newest and swankiest TV.  If its just got to be the best for you, your best Quality Setting choice may be the **Preset Quality** - **HD 1080p**.
-  
-  
-
-####Advanced Custom Examples#
-
-_I Only Want WEB-DLs_  
-Use the Custom setting to choose the Initial Qualities of 720p WEB-DL and 1080p WEB-DL.  Nothing but WEB-DLs for you!
-
-_I'm an Archivist, give me it all!_  
-Use the Custom setting to choose the Initial Quality of SD, and choose every other Quality under the Archive Qualities.  As a fair warning: This will download **every** release that comes out for that show in order of increasing quality, as they are released.
-
-_I want a version for watching now, and at least one 1080p quality for a long-term collection_  
-Say you want something that would normally fall under the Preset Quality of HD 720p, but you also would like to have a 1080p version for your long-term collection.
-1) Choose the Preset Quality - HD 720p  
-2) Change the Preset Quality to Custom.  You'll see that all of the HD 720p Qualities are chosen under Initial  
-3) Select the Archive Qualities of HD 1080p, 1080p WEB-DL, and 1080p BluRay  
-    * This _will_ download progressively higher quality 1080p releases until SickGear reaches 1080p BluRay, only then will it stop  
-
-_Its a great show, I've got to get **Any** version for watching now, and **only one** 720p quality for a long-term collection_  (For the record, I call this the "Game of Thrones" Setting)  
-So you need to watch it now and you'd be happy to watch any version quick! But its so good you'll watch it again and again, and your collection revolves around 720P episodes.  
-1) Choose the Preset Quality - Any  
-2) Change the Preset Quality to Custom.  You'll see that all of the Any Qualities are chosen under Initial  
-3) Select the Archive Qualities of HD 720p, 720p WEB-DL, and 720p BluRay  
-4) Save the page (this will activate the Archive on First Match feature) and then come back to the same Edit page  
-5) Check off the **Archive on First Match** Setting  
-
-This will allow you to get your grubby little hands on the first release that hits the interwebz, and as soon as **any one** of the 720p qualities is released, SickGear will download the **first only** and then stop!  No multiple Archive downloads for you, just viewing pleasure :)  
-  
-  
-  
-####Media Extensions#
-'avi', 'mkv', 'mpg', 'mpeg', 'wmv', 'ogm', 'mp4', 'iso', 'img', 'divx', 'm2ts', 'm4v', 'ts', 'flv', 'f4v', 'mov', 'rmvb', 'vob', 'dvr-ms', 'wtv', 'ogv', '3gp'
+***

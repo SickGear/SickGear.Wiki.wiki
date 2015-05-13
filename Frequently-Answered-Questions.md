@@ -10,6 +10,7 @@
 * [Releases with a different show name than listed in SickGear, and are not snatched](#not-snatched)
 * [Error: Rar Not Supported: No suitable RAR unpacker installed](#error-rar)  
 * [Error while searching ..., skipping: 'NoneType' object is not iterable](#object-is-not-iterable)
+* [Can you please add a provider?](#can-you-please-add-a-provider)  
 
 <hr>
 <a name="scene"></a>
@@ -31,6 +32,9 @@ Sorry, we don't have any _pre-built_ NAS versions of SickGear.
 <a name="fetch_head-error"></a>
 <h4>Cannot update SickGear, Git gives FETCH_HEAD error</h4>
 
+error text can include...  
+**"Your local changes to the following files would be overwritten by merge"**  
+
 Your local SickGear distribution may have changed, use the following commands...
 
 _On Windows or OS X:_
@@ -43,16 +47,21 @@ git pull
 _On Synology:_
 * Stop SB using Syno package tool
 * Remove current sourcecode
+* Fresh clone
+* Start SB using Syno package tool
 ```
 cd /volume1/@appstore/sickbeard-custom/var
 rm -Rf SickBeard
-```
-* Fresh clone
-```
 /volume1/@appstore/git/bin/git clone https://github.com/SickGear/SickGear.git SickGear
 ```
-* Start SB using Syno package tool
-* Enjoy!
+  
+  
+_Other Systems or if the above fails:_  
+* From commandline, and in your sickgear folder run:
+```
+git reset --hard origin/master
+```
+
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
@@ -113,3 +122,21 @@ Close SickGear, then delete _cache.db_ in your SickGear directory. This may solv
 If you still have the same issues, search the repository for the error message (without the specific provider name) and if there's an open issue, copy your log (at Debug level). If no such issue exists, open a new one. 
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="can-you-please-add-a-provider"></a>
+<h4>Can you please add a provider?</h4>
+
+Before raising a request, please check that the provider meets the following requirements  
+  
+1) Is an English site providing english torrents  
+2) Has an API (json based)  
+3) Can provide the devs with an invite to the site  
+  
+Final words...
+* Be aware that a provider may be rejected regardless of its availability in other places  
+* SG devs have final say. Want to moan? Go elsewhere, we have zero need for attitude  
+  
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>

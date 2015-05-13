@@ -2,4 +2,4 @@
 
 [[images/SickGearLogo.png]]
 
-**See the other links to the right under the section _Pages_ for more**
+**See the other links to the right under the section _SickGear Wiki Home_ for more**
