@@ -18,22 +18,25 @@ Install required dependencies
     
 
 Clone repository to the install path, in this case **/opt/sickgear/app/**<br>
-Update commands with the user to run SickGear as, in this case **user1** and **group1**
+Issue the following commands with credentials to run SickGear under, the example shows **[user]** and **[group]**
 
     
     sudo mkdir -p /opt/sickgear/app
     sudo mkdir -p /opt/sickgear/data
     sudo git clone https://github.com/SickGear/SickGear.git /opt/sickgear/app
-    sudo chown user1:group1 -R /opt/sickgear
+    sudo chown [user]:[group] -R /opt/sickgear
     sudo chmod +x /opt/sickgear/app/startup-scripts/*
     sudo chomod -R 755 /opt/sickgear/
     
+* [user] should be replaced with a user of your choice, e.g. PVR
+* [group] should be replaced with a group of your choice, e.g. apps
 
 Start SickGear
 
     
-    sudo -u user1 python2 /opt/sickgear/app/SickBeard.py  -q --daemon --nolaunch --datadir=/opt/sickgear/data
+    sudo -u [user] python2 /opt/sickgear/app/SickBeard.py  -q --daemon --nolaunch --datadir=/opt/sickgear/data
     
+* [user] should be replaced with a user of your choice, e.g. PVR
 
 You should be able to access SickGear at http://localhost:8081
 
