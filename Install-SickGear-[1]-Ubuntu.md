@@ -1,9 +1,7 @@
 [**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
 
-## SickGear Install Guide ... Ubuntu
-
-### 1. Ubuntu
-Update first
+## Ubuntu : SickGear Install Guide 
+First, update
 
 ```bash 
 sudo apt-get update

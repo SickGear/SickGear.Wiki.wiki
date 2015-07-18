@@ -2,4 +2,6 @@
 
 [[images/SickGearLogo.png]]
 
+[[http://i.imgur.com/jIbCKdz.gif]]
+
 **See the other links to the right under the section _SickGear Wiki Home_ for more**

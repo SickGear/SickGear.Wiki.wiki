@@ -20,8 +20,12 @@ Caveat: Please don't tell us what is and isn't important for tracking down an is
 
 ***
 
-### An Issue Report Example
+### Issue Report Examples
+Here are two great issue reports. The detail enabled a quick confirmation of the issue and therefore a ***quick fix***.  
+* [Great real user issue #1](https://github.com/SickGear/SickGear/issues/467)  
+* [Great real user issue #2](https://github.com/SickGear/SickGear/issues/469)  
 
+Another example...  
 **(1)**  
 Applies to: develop (d452f199b6291300a4dcda46ebe0dd4bb773c942)  
 

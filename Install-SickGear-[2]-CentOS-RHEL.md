@@ -1,9 +1,6 @@
 [**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
 
-## SickGear Install Guide ... CentOS / RHEL / Fedora
-
-### 2. CentOS / RHEL / Fedora
-
+## CentOS / RHEL / Fedora : SickGear Install Guide 
 The installation should also be applicable to RHEL 6 and Fedora (12, 13, or 14) with minimal changes.
 
 The installation assumes that you're not using the root user to install/run SickGear - the entries for **user:group** throughout the document will have to be modified to match your user configuration.

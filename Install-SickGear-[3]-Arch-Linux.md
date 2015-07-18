@@ -1,38 +1,28 @@
 [**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
 
-## SickGear Install Guide ... Arch Linux
-
-### 3. Arch Linux
-
-Update first
-
+## Arch Linux : SickGear Install Guide 
+First, update
     
-    sudo pacman -Sy
-    sudo pacman -Syua
-    
-
+    sudo pacman -Syu
+   
 Install required dependencies
-
     
     sudo pacman -S python-cheetah git python2
     
-
 Clone repository to the install path, in this case **/opt/sickgear/app/**<br>
 Issue the following commands with credentials to run SickGear under, the example shows **[user]** and **[group]**
-
     
     sudo mkdir -p /opt/sickgear/app
     sudo mkdir -p /opt/sickgear/data
     sudo git clone https://github.com/SickGear/SickGear.git /opt/sickgear/app
     sudo chown [user]:[group] -R /opt/sickgear
     sudo chmod +x /opt/sickgear/app/startup-scripts/*
-    sudo chomod -R 755 /opt/sickgear/
+    sudo chmod -R 755 /opt/sickgear/
     
 * [user] should be replaced with a user of your choice, e.g. PVR
 * [group] should be replaced with a group of your choice, e.g. apps
 
 Start SickGear
-
     
     sudo -u [user] python2 /opt/sickgear/app/SickBeard.py  -q --daemon --nolaunch --datadir=/opt/sickgear/data
     
@@ -73,7 +63,6 @@ Make sure SickGear isn't running
     ```
 
 Run the service
-
     
     sudo systemctl daemon-reload
     sudo systemctl enable sickgear

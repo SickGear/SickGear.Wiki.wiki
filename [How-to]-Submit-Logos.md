@@ -13,7 +13,7 @@ Submitting network logos
 
 When submitting a network logo, please submit as a 64px wide x 32px high transparent png with the logo horizontally and vertically centered.<br>
 
-Please note that SickGear only will accept logos for english networks (the exception being japanese networks which air anime)
+Please note that SickGear will only accept logos for English networks (the exception being Japanese networks which air anime)
 
 [Network Blank](https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/networkblank.png)
 

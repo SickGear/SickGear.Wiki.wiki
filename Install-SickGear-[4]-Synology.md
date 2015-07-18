@@ -1,9 +1,6 @@
 [**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
 
-## SickGear Install Guide ... Synology
-
-### 4. Synology
-
+## Synology : SickGear Install Guide
 1. Open the Package Center
 
 2. Go to Settings > General
@@ -12,7 +9,7 @@
 
 4. Install Git
 
-5. Install Sickbeard-Custom with the following options:
+5. Install using Sickbeard-Custom but with the following options:
 
     ```
     Fork URL: git://github.com/SickGear/SickGear.git

@@ -11,6 +11,7 @@
 * [Error: Rar Not Supported: No suitable RAR unpacker installed](#error-rar)  
 * [Error while searching ..., skipping: 'NoneType' object is not iterable](#object-is-not-iterable)
 * [Can you please add a provider?](#can-you-please-add-a-provider)  
+* [Drop down selector is unreadable due to colours on G-Chrome](#g-css-bug)  
 
 <hr>
 <a name="scene"></a>
@@ -129,14 +130,28 @@ If you still have the same issues, search the repository for the error message (
 
 Before raising a request, please check that the provider meets the following requirements  
   
-1) Is an English site providing english torrents  
-2) Has an API (json based)  
+1) Is an English site providing English torrents  
+2) Has an API (JSON based)  
 3) Can provide the devs with an invite to the site  
   
 Final words...
 * Be aware that a provider may be rejected regardless of its availability in other places  
 * SG devs have final say. Want to moan? Go elsewhere, we have zero need for attitude  
   
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+<hr>
+<a name="g-css-bug"></a>
+<h4>Drop down selector is unreadable due to colours on G-Chrome?</h4>
+ 
+
+Edit: 25 Oct 2015 ... confirmed Google Chrome version 46.0.2490.80 was the first release to contain the fixed CSS code.
+ 
+The drop down selectors in some place are incorrectly coloured on version 45 of the Chromium browser, the issue has been
+confirmed by the G developers and fixed for version 47. We suggest you use another browser until released (Sep 2015).
+ 
+Further reading... <a title="Issue 526077" href="https://code.google.com/p/chromium/issues/detail?id=526077">Issue 526077</a>
+ 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
 <hr>
