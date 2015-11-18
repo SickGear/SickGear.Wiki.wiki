@@ -1,6 +1,8 @@
-**SickGear Wiki**: [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
+**SickGear Wiki**: **Home** | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | [Install Guides](Installation-Instructions)
 
 [[images/SickGearLogo.png]]
+
+You can [get SickGear here](https://github.com/SickGear/SickGear)
 
 [[http://i.imgur.com/jIbCKdz.gif]]
 

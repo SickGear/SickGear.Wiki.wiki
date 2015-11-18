@@ -5,4 +5,5 @@
 [Frequently Answered Questions](Frequently-Answered-Questions)<br />
 [Install Guides](Installation-Instructions)<br />
 [Episode Status](Episode-Status)<br />
-[Quality Settings](Quality-Settings)
+[Quality Settings](Quality-Settings)<br />
+[History](History)
