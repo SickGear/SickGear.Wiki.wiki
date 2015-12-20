@@ -1,98 +1,83 @@
-[**SickGear Wiki**](Home): [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | **Install Guides**
+**SickGear Wiki**: [[Home]] | [Reporting Issues]([How-to]-Report-Issues) | [Frequently Answered Questions](Frequently-Answered-Questions) | > [Install Guides](Installation-Instructions) <
 
-## CentOS / RHEL / Fedora : SickGear Install Guide 
-The installation should also be applicable to RHEL 6 and Fedora (12, 13, or 14) with minimal changes.
+## Pyenv : SickGear Install Guide
 
-The installation assumes that you're not using the root user to install/run SickGear - the entries for **user:group** throughout the document will have to be modified to match your user configuration.
 
-1. Install rpmFusion non-free repository 
-    The repository is needed for unrar installation
+* [Install](#install)
 
-   ```bash
-   sudo rpm -ivh http://download1.rpmfusion.org/nonfree/el/updates/6/i386/rpmfusion-nonfree-release-6-1.noarch.rpm
-   ```
 
-2. Install prerequisites
+<hr>
+<h4>Python development dependencies</h4>
 
-   ```bash
-    sudo yum install python-cheetah unrar wget git 
-    ```
+```
+You need to install development dependencies for python manually. This guide doesn't
+cover those. Usually this means that you need a working compiler and standard headers
 
-3. Clone SickGear git repo
+CentOS / RHEL / Fedora:
+gcc is needed for RHEL, possibly others.  
+# yum install patch sqlite-devel bzip2-devel readline-devel zlib-devel openssl-devel
 
-    ```bash
-    sudo git clone https://github.com/SickGear/SickGear.git /usr/share/SickGear
-    ```
+Debian / Ubuntu:  
+# apt-get install curl git-core build-essential libsqlite3-dev libbz2-dev libreadline-dev libssl-dev zlib1g-dev
+```
 
-4. Set correct ownership
+<hr>
+<a name="install"></a>
+<h4>Installation</h4>
 
-    ```bash
-    chown -R user:group /usr/share/SickGear
-    ```
+Clone the repository to where you want to install it, in this case /opt/sickgear
+Please update the commands with the user you wish to run SickGear as.
+In this case it's going to be **user1**.
 
-5. Copy init file to system init
+The commands below are run as as **user1**.
 
-    ```bash
-    sudo cp /usr/share/SickGear/init.fedora /etc/init.d/SickGear
-    ```
+```
+sudo git clone https://github.com/SickGear/SickGear.git /opt/sickgear
+sudo chown user1 -R /opt/sickgear
+```
 
-6. Make init file executable
+Install pyenv
+```
+git clone https://github.com/yyuu/pyenv /opt/sickgear/.pyenv
+```
 
-    ```bash
-    sudo chmod +x /etc/init.d/SickGear
-    ```
+Install the desired python version
+```
+PYENV_ROOT=/opt/sickgear/.pyenv /opt/sickgear/.pyenv/bin/pyenv install 2.7.10
+```
 
-7. Modify init file
+Install SickGear dependencies
+```
+cd /opt/sickgear && /opt/sickgear/.pyenv/versions/2.7.10/bin/pip install -r requirements.txt
+```
 
-    ```bash
-    sudo sed 's|/etc/sysconfig/sickbeard|/etc/sysconfig/SickGear|' -i /etc/init.d/SickGear
-    ```
+Start SickGear
 
-8. Create configuration file /etc/sysconfig/SickGear with the following content
+```
+/opt/sickgear/.pyenv/versions/2.7.10/bin/python /opt/sickgear/SickBeard.py
+```
+You should be able to access SickGear at http://localhost:8081.
 
-    ```bash
-    # SickGear service configuration
-    
-    #run SickGear as
-    SB_USER=media
-    SB_HOME=/usr/share/SickGear
-    SB_DATA=/usr/share/SickGear
-    SB_PIDFILE=/usr/share/SickGear/SickGear.pid
-    
-    #gui address, eg: \${protocol}://\${host}:\${port}/SickGear/
-    protocol=http
-    host='<<< hostname or IP >>>' #example host=mymachine
-    port='<<<Desired Port>>>'     #example port=8081
-    
-    #leave blank if no username/password is required to access the gui
-    username=
-    password=
-    
-    #use nice, ionice, taskset to start SickGear
-    nicecmd=
-    #  example: nicecmd="nice -n 19 ionice -c3"
-    ```
+If you want SickGear to start at boot.  
+[Ubuntu] example, you will change this to fit your OS (init.debian, init.fedora)...
+```
+sudo cp /opt/sickgear/init-scripts/init.ubuntu /etc/init.d/sickgear
+```
+then,  
+```
+echo "PYTHON_BIN=/opt/sickgear/.pyenv/versions/2.7.10/bin/python" | sudo tee /etc/default/sickgear
+echo "RUN_AS=user1" | sudo tee -a /etc/default/sickgear
+update-rc.d sickgear defaults
+```
 
-9. Add the sickgear service to system services
-    
-    ```bash
-    sudo chkconfig --add SickGear
-    ```
+Now make sure SickGear isn't running and start the service.
 
-10. Configure SickGear service to start on system startup
-    
-    ```bash
-    sudo chkconfig SickGear on
-    ```
+Run the service
 
-11. Start SickGear service
-    
-    ```bash
-    sudo service SickGear start
-    ```
+```
+sudo service SickGear start
+```
 
-All done, verify that SickGear is accessible at gui address, eg: http://mymachine:8081/SickGear
-
-Celebrate with some impromptu dancing!!
+All done, you can access SickGear at http://localhost:8081
 
 ***

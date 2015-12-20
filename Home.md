@@ -7,3 +7,5 @@ You can [get SickGear here](https://github.com/SickGear/SickGear)
 [[http://i.imgur.com/jIbCKdz.gif]]
 
 **See the other links to the right under the section _SickGear Wiki Home_ for more**
+
+[[images/irc_sickgear.png]]

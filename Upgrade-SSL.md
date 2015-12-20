@@ -5,7 +5,7 @@
 Some users experience SSL connection errors that contain the following text:
 `error:14077438:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert internal error...`
 
-* [Causes](#causes)
+* [Cause](#cause)
 * [Solutions](#solutions)
 * [Windows](#windows-x64-should-work-for-x86-too)
 * [QNAP](#qnap)
@@ -13,9 +13,29 @@ Some users experience SSL connection errors that contain the following text:
 * [Notes](#notes)
 
 ___
-### Causes
+### Cause
 
 * Your installed OpenSSL version is less than 1.0.1
+
+To check version numbers, on the command line run...
+```
+python -c "import ssl;import OpenSSL;print ssl.OPENSSL_VERSION;print 'pyOpenSSL ' + OpenSSL.__version__"
+```
+Ideally, you want to see something equal or better than ...
+```
+OpenSSL 1.0.2a 19 Mar 2015
+pyOpenSSL 0.15.1
+```
+Or, for example on ubuntu 14.04 LTS
+```
+~$ dpkg -p openssl | grep Version
+$ openssl version
+```
+to yield something better than,
+```
+Version: 1.0.1f-1ubuntu2.17  
+OpenSSL 1.0.1f 6 Jan 2014  
+```
 
 ___
 ### Solutions
