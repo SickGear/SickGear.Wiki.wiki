@@ -24,8 +24,9 @@ Further thanks for pointing out improvements; kaotix (1), sund00bie (4)
 ## Misc
 
 * [Migrate Sick*](Install-SickGear-[0]-Migrate)
+* [onTxComplete - A script for Windows torrent clients](Install-SickGear-[90]-Torrent-Clients)
 * [Upgrade SSL](Upgrade-SSL)
-* [Extras (SG PP -> SAB, Unrar 3.0 for Rpi)](Install-SickGear-[20]-Extras)
+* [Extras (SG PP -> SAB, Unrar 3.0 for Rpi)](Install-SickGear-[80]-Extras)
 
 ## The Fanart feature on display show page
 [[images/screenies/fanart.gif]]

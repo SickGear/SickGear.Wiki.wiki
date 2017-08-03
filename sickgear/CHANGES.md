@@ -1,4 +1,31 @@
-﻿# 23
+﻿# 28
+### 0.12.27 (2017-08-22 19:00:00 UTC)
+
+* Update to UnRar 5.50 release
+* .
+
+
+### 0.12.26 (2017-08-20 13:05:00 UTC)
+
+* Fix infinite loop loading network_timezones
+* Change add optional "stack_size" setting as integer to config.ini under "General" stanza
+* Change prevent too many retries when loading network timezones, conversions, and zoneinfo in a short time
+* Update to UnRar 5.50 beta 6
+* .
+
+
+### 0.12.25 (2017-06-19 23:35:00 UTC)
+
+* Remove provider SceneAccess
+* .
+
+
+### 0.12.24 (2017-07-31 20:42:00 UTC)
+
+* Fix copy post process method on posix
+* .
+
+
 ### 0.12.23 (2017-07-18 16:55:00 UTC)
 
 * Remove obsolete tvrage_api lib

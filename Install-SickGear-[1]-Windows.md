@@ -11,17 +11,17 @@ The following 5 step installation guide should take no longer than 10 mins to co
   
 <img src="images/networkblank.png" width="64px" height="1px" alt="" />
   
-1) Install Git for Windows, noting the location where Git will be installed for the [post installation](https://github.com/SickGear/SickGear/wiki/Install-SickGear-%5B1%5D-Windows#post-installation) stage  
+1) Install Git for Windows, noting the location where Git will be installed for the [post installation](https://github.com/SickGear/SickGear.Wiki/wiki/Install-SickGear-%5B1%5D-Windows#post-installation) stage  
 Use the default install options **except** the highlighted changes in the following screenshots...  
 
 |Git options to change during installation|
 |:---------------------:|
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-01.png" /> |
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-02.png" /> |
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-03.png" /> |  
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-04.png" /> |  
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-05.png" /> |  
-| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/install-[1]-git-06.png" /> |  
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-01.png" /> |
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-02.png" /> |
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-03.png" /> |  
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-04.png" /> |  
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-05.png" /> |  
+| <img align="center" src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/install-[1]-git-06.png" /> |  
   
 <a title="top" href="#windows-7-and-newer"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
   
@@ -35,7 +35,7 @@ You must exit everything that uses the existing Python installation, then at a c
 **fresh installation<sup>*</sup>**
 * Install the downloaded ActiveState Python (use the default install options)
 * Verify the Python installation, open a new command prompt **as Administrator** and enter...
-  * `python -V`  ...*to verify that* **Python 2.7.13** series *is output*
+  * `python -V`  ... (Capital V) *and make sure that* **Python 2.7.13** is displayed in the console
   * `python -m pip list` ...*to view current installed python modules*
 
   A fresh install will typically list python modules...
@@ -158,12 +158,14 @@ It failed? Run ```python -V``` and make sure you are _not_ trying to use Python 
   
 5) Copy the shortcut to your startup folder to auto run each bootup, double click it to run now
 
-All done, you can access SickGear at http://localhost:8081  
+Nearly done, you can access SickGear at http://localhost:8081  
   
   
 ##### Post installation
 In SickGear, at page /config/general/advanced set 'Git executable path' to that noted in step 1...  
  E.g. ```C:\Program Files (x86)\Git\bin\git.exe```
   
+  
+All Done - now go play  
   
 ***

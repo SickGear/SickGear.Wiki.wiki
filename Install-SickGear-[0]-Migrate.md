@@ -7,7 +7,7 @@ This guide shows how to migrate from the alternative Sickbeard, Sickrage, or oth
 Difficulty - Easy, estimated max. time: 10 mins.  
   
 ##### Requirement  
-If SickGear isn't installed, complete an [installation](https://github.com/SickGear/SickGear/wiki/Installation-Instructions) for your platform then continue below...  
+If SickGear isn't installed, complete an [installation](https://github.com/SickGear/SickGear.Wiki/wiki/Installation-Instructions) for your platform then continue below...  
   
 ##### Either... (Method 1)
 * Duplicate the Sick Beard ```/data/``` folder to a new ```<location>/data/```  

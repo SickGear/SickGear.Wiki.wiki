@@ -10,7 +10,7 @@
 <h4>Python version old warning, upgrade?</h4>
 
 Tip: If you find you need to upgrade Python, here are [some packages](https://launchpad.net/~fkrull/+archive/ubuntu/deadsnakes-python2.7/+packages) for Utopic, Trusty, and Precise.
-Or, install an independent [Python from official source](https://github.com/SickGear/SickGear/wiki/Install-SickGear-%5B7%5D-Debian)
+Or, install an independent [Python from official source](https://github.com/SickGear/SickGear.Wiki/wiki/Install-SickGear-%5B7%5D-Debian)
 
 <hr>
 <a name="install"></a>

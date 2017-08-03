@@ -3,7 +3,7 @@
 ## CentOS / RHEL / Fedora : SickGear Install Guide 
 
 **1.Feb.2016**
-The following guide installs a python version older than the *now* supported 2.7.9+, therefore, unless you know what to do, use this [new guide](https://github.com/SickGear/SickGear/wiki/Install-SickGear-%5B2%5D-CentOS-RHEL)
+The following guide installs a python version older than the *now* supported 2.7.9+, therefore, unless you know what to do, use this [new guide](https://github.com/SickGear/SickGear.Wiki/wiki/Install-SickGear-%5B2%5D-CentOS-RHEL)
 
 <hr>
 The installation should also be applicable to RHEL 6 and Fedora (12, 13, or 14) with minimal changes.

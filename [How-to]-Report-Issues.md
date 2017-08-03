@@ -19,7 +19,7 @@ Also, you can use your written steps to verify that the issue is actually fixed.
   
 Note<sup>4</sup>: Logs *must* be created by setting "File logging level" to "DB and the next 4 levels" at General Config
 **before** you reproduce the issue again yourself at step 3 above.
-<img src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/screenies/config-log-level-debug.png">
+<img src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/screenies/config-log-level-debug.png">
 
 
 ### Issue Report Tips
@@ -27,7 +27,7 @@ Note<sup>4</sup>: Logs *must* be created by setting "File logging level" to "DB 
 :+1: Do wrap log lines in "\<pre>" tags for better readability. <sup>5</sup>E.g. **\<pre> log text here \</pre>**  
 :-1: Don't write an essay. Long reports take longer to answer due to a human reaction that is [TL;DR](https://en.wiktionary.org/wiki/TL;DR)
 :+1: Do use the GitHub Gists feature instead of Pastebin...
-<img src="https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/prefer-gists.png">
+<img src="https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/prefer-gists.png">
 ***
 
 ### Issue Report Examples

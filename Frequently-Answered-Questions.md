@@ -10,19 +10,20 @@
 * [Cannot switch branch](#switch_branch-error)
 * [Reverse Proxy is not working](#reverse-proxy)
 * [Error: Rar Not Supported: No suitable RAR unpacker installed](#error-rar)
-* [Can you please add a provider?](#can-you-please-add-a-provider)
 * [Drop down selector is unreadable due to colours on G-Chrome](#g-css-bug)
+* [rTorrent](#rtorrent)
+* [Can you please add a provider?](#can-you-please-add-a-provider)
 * [Can other languages be supported?](#other-langs)
 
 <hr>
 <a name="not-process"></a><a name="not-snatched"></a>
 <h4>A release with a different show name than listed in SickGear won't process/snatch</h4>
 
-If you encounter a release with a different show name than the one SickGear uses, you can add it as an alternative show name.
+If you encounter a release with a different show name than the one SickGear uses for display, you can add it as an alternative show name.
 
-A common use case is a show name without a year (i.e. _Revolution_), where some releases add the premiered year of the show (i.e. _Revolution (2012)_).
+A common use case is a show name without a year (i.e. _Revolution_), where some releases add the premiered year of the show (i.e. _Revolution (2012)_), another is an acronym filename (i.e. TBBT).
 
-Alternative titles are clear to see in the logs, e.g. "_Must add show to SickGear..._". To add an alt, display the show details, click "Edit", then "Add" an "Alternative.Showname" as required.
+Alternative titles are easy to spot, look in the logs for "_Must add show to SickGear..._". To add an alt, display the show details, click "Edit", then "Add" an "Alternative.Showname" as required.
 
 SickGear will process releases named in the original and all alternative ways that you provide.
 <img src="images/screenies/editshow-alt-name.gif">
@@ -34,7 +35,7 @@ Note: This image shows the original listed name in the title, in white text afte
 <a name="scene"></a>
 <h4>What does "Scene numbering" do?</h4>
 
-Scene numbering addresses the issue where released episodes are numbered differently to what the broadcast network lists them as. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) and [tvrage (scene)](http://anonymz.com/?http://goo.gl/eCxgtN) listings of American Dad highlight scene number differences.
+Scene numbering addresses the issue where released episodes are numbered differently to what the broadcast network lists them as. The [tvdb (network)](http://anonymz.com/?http://goo.gl/cJMSD) listing of American Dad highlight scene number differences.
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
@@ -78,21 +79,23 @@ git reset --hard origin/master
 <a name="switch_branch-error"></a>
 <h4>Cannot switch branch</h4>
 
-A failure to switch to the develop branch may be because there is *'not a git repository'* or logs may produce the following log output...
+A failure to switch to the develop branch may be because there is *'not a git repository'* - or  - logs may produce the following output...
 ```
 git checkout -f develop returned : error: pathspec 'develop' did not match any file(s) known to git
 ```
-Reason: A local git repo was not yet properly set up for SickGear
+Possible reason: A local git repo was not yet properly set up for SickGear
 
-To fix this, run the following commands to use the SickGear repo...
+<a name="switch_branch-fix"></a>
+**Run the following commands to switch to use the SickGear repo...**
 ```
 cd to_base_path_of_sickgear_files
 ```
-If base_path does **not** contain a .git directory (e.g. installed from a zip file), initialize SickGear GitHub...
+If the path above does **not** contain a .git directory (check with `dir` or `ls -la`), initialize a repo...
 ```
 git init
 ```
-Otherwise, continue here...
+Otherwise, continue here... 
+(if the line below ```git remote rm origin``` reports "fatal: No such remote: origin", that's fine, just continue)  
 ```
 git remote rm origin
 git remote add origin http://github.com/SickGear/SickGear.git
@@ -100,14 +103,13 @@ git pull -f origin
 git checkout -f --track -B master remotes/origin/master
 git checkout -f --track -B develop remotes/origin/develop
 ```
-Tip: the line ```git remote rm origin``` may report "fatal: No such remote: origin", this is fine, continue.
 
-What to expect when running the above commands...
+Roughly, what to expect in the display when running the above commands...
 <img src="images/screenies/setuprepo.png">
 
-When you start SickGear, your files are the latest develop branch files - check the help page.
+When you start SickGear, your files are the latest `develop` branch files - check the About/help page.
 
-If the above fails, best that you follow [steps to properly install SickGear](https://github.com/SickGear/SickGear/wiki/Installation-Instructions).
+If the above fails, best that you follow [steps to properly install SickGear](https://github.com/SickGear/SickGear.Wiki/wiki/Installation-Instructions).
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
@@ -125,29 +127,14 @@ Make the following changes to your config.ini file:
 <a name="error-rar"></a>
 <h4>Error: Rar Not Supported: No suitable RAR unpacker installed</h4>
 
-SickGear has ability to unpack RAR archived releases but is distributed without an OS-specific UNRAR binary. If you get this error, download a RAR binary and place it in _SickGear/lib/unrar2/_
+SickGear has ability to unpack RAR archived releases but is distributed only with Windows UNRAR binary. If you get this error, download a RAR binary and place it in _SickGear/lib/rarfile/_
 
-RAR Binary for...
-* Windows: [UNRAR for Windows] (http://www.rarlab.com/rar/UnRARDLL.exe)
-* Linux x32: [UNRAR for Linux x32] (http://www.rarlab.com/rar/rarlinux-4.1.1.tar.gz)
-* Linux x64: [UNRAR for Linux x64] (http://www.rarlab.com/rar/rarlinux-x64-4.1.1.tar.gz)
-* Mac OS X: [UNRAR for OS X] (http://www.rarlab.com/rar/rarosx-5.1.b3.tar.gz) **DEAD LINK** - then _chmod +x unrar_ in Terminal.
+UnRAR Binary for...
+* Windows: [UNRAR for Windows](http://www.rarlab.com/rar/wrar55b6.exe) - extract Trial package, then copy freeware UnRar.exe
+* Linux x32: [UNRAR for Linux x32](http://www.rarlab.com/rar/rarlinux-5.5.b6.tar.gz)
+* Linux x64: [UNRAR for Linux x64](http://www.rarlab.com/rar/rarlinux-x64-5.5.b6.tar.gz)
+* Mac OS X: [UNRAR for OS X](http://www.rarlab.com/rar/rarosx-5.5.b6.tar.gz) - then _chmod +x unrar_ in Terminal.
 * For other platforms: http://www.rarlab.com/rar_add.htm
-
-<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
-
-<hr>
-<a name="can-you-please-add-a-provider"></a>
-<h4>Can you please add a provider?</h4>
-
-Before raising a request, please check the following requirements
-
-1) The provider is an English written site providing English releases  
-2) A full access invite can be provided to the site  
-
-Final words...
-* Be aware that a provider may be rejected regardless of its availability in other places
-* SG devs have final say. Want to moan? Go elsewhere, we have zero need for attitude
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
@@ -162,6 +149,35 @@ The drop down selectors in some place are incorrectly coloured on version 45 of 
 confirmed by the G developers and fixed for version 47. We suggest you use another browser until released (Sep 2015).
 
 Further reading... <a title="Issue 526077" href="https://code.google.com/p/chromium/issues/detail?id=526077">Issue 526077</a>
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+
+<hr>
+<a name="rtorrent"></a>
+<h4>Connect to rTorrent</h4>
+
+* rTorrent must be compiled with `xmlrpcenabled`
+* In `.rtorrent.rc` make sure to set `scgi_port = 127.0.0.1:5000`
+* rTorrent can run local to an SG install using `scgi://localhost:5000/`
+* SG has been verified to work on a remote box to the rtorrent/rutorrent setup, 
+  the result of clicking [Test connection] was "Success: Connected and Authenticated"
+  
+(with thanks to Dominian and tehspede in IRC)
+
+<a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
+
+
+<hr>
+<a name="can-you-please-add-a-provider"></a>
+<h4>Can you please add a provider?</h4>
+
+Before raising a request, please check the following
+
+1) The provider must be an English written site providing English releases  
+2) We require login access to maintain availability of private sites  
+
+Note: A provider may be rejected, or removed if considered dead or fails to uphold access for SG dev  
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 
@@ -184,7 +200,7 @@ A simple method to get cookies for a logged into provider (like TorrentDay, Scen
   <source src="images/screenies/cookies.mp4" type="video/mp4">
   <img src="images/screenies/cookies.gif">
 </video>
-(tip: hard refresh to restart video)
+(tip: hard refresh your browser to replay the above video)
 
 <a title="top" href="#frequently-answered-questions-faq"><img src="images/top.gif" width="31px" height="11px" alt="" /></a>
 

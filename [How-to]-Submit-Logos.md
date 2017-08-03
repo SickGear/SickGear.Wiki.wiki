@@ -5,7 +5,7 @@ Submitting provider logos
 
 When submitting a provider logo, please submit as a 16px x 16px transparent png with the logo horizontally and vertically centered.<br>
 
-[Provider Blank](https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/providerblank.png)
+[Provider Blank](https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/providerblank.png)
 
 
 Submitting network logos
@@ -15,7 +15,7 @@ When submitting a network logo, please submit as a 64px wide x 32px high transpa
 
 Please note that SickGear will only accept logos for English networks (the exception being Japanese networks which air anime)
 
-[Network Blank](https://raw.githubusercontent.com/wiki/SickGear/SickGear/images/networkblank.png)
+[Network Blank](https://raw.githubusercontent.com/wiki/SickGear/SickGear.Wiki/images/networkblank.png)
 
 
 Submitting all white logos
